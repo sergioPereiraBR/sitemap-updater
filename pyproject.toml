@@ -1,0 +1,16 @@
+[project]
+name = "sitemap-updater"
+version = "0.1.0"
+description = "Atualizador automático do sitemap.xml via FTP"
+authors = [
+    {name = "Sergio Pereira",email = "sergiopereira.br@hotmail.com"}
+]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "python-dotenv (>=1.2.2,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
